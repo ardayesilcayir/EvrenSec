@@ -30,5 +30,3 @@ To analyze user inputs in EVREN and detect potential security threats (e.g., XSS
 ## 📜 License
 MIT License
 
-## 📞 Contact
-[Your Name] - [your.email@example.com]
